@@ -1,0 +1,39 @@
+/* Center container */
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+/* Common button style */
+.custom-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Start button */
+.start-btn {
+  background-color: #2e7d32; /* green */
+}
+
+.start-btn:hover {
+  background-color: #1b5e20;
+}
+
+/* Stop button */
+.stop-btn {
+  background-color: #d32f2f; /* red */
+}
+
+.stop-btn:hover {
+  background-color: #b71c1c;
+}
